@@ -13,6 +13,28 @@ To write a Python program to check whether the given number is **even** or **odd
 
 ## 🧾 Program
 
+```python
+a = int(input())
+if a % 2 == 0:
+    print('EVEN')
+else:
+    print('ODD')
+```
+
+**Explanation:** The remainder after division by 2 determines parity.
+
 ## Output
 
+Sample input:
+```text
+8
+```
+
+Expected sample output:
+```text
+EVEN
+```
+
 ## Result
+
+The program demonstrates the specified Python concept.

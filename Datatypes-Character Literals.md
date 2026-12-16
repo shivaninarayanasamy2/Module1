@@ -9,6 +9,21 @@ To write a Python program that prints the characters `'T'` and `'a'` using chara
 
 ## 🧾 Program
 
+```python
+print('T')
+print('a')
+```
+
+**Explanation:** Single characters are strings of length one.
+
 ## Output
 
+Expected sample output:
+```text
+T
+a
+```
+
 ## Result
+
+The program demonstrates the specified Python concept.
